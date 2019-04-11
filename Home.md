@@ -1,0 +1,11 @@
+## To backup and restore mongo db
+
+```
+To dump your database for backup you call this command on your terminal
+
+mongodump --db database_name --collection collection_name
+
+To import your backup file to mongodb you can use the following command on your terminal
+
+mongorestore --db database_name path_to_bson_file
+```
